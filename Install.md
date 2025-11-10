@@ -9,7 +9,7 @@ It's the easiest and recommended one!
 1. Go to [the add-on's store page](https://addons.mozilla.org/addon/media-downloader-unleashed/)
 2. Click on "Install"!
 
-That's it, the add-on is installed! You can now [start using it](Start using the add-on.md)!
+That's it, the add-on is installed! You can now [start using it](https://github.com/helloyanis/media-downloader-unleashed/wiki/Start-using-the-add-on)!
 
 ### Method 2 (Medium 😐) : Install from GitHub releases *(All browsers)*
 
@@ -35,7 +35,7 @@ If you use a Chromium browser, of if for some reason you can't access Mozilla's 
 </ul>
 </details>
 
-The add-on should be installed! You can now [start using it](Start using the add-on.md)!
+The add-on should be installed! You can now [start using it](https://github.com/helloyanis/media-downloader-unleashed/wiki/Start-using-the-add-on)!
 
 ### Method 3 (Hard 😨) : Build for yourself
 
@@ -45,7 +45,7 @@ If you live in a constant state of fear and would like to build the add-on by yo
 2. In your cloned repository, compress all the contents of the `/src` folder into a `.zip` file, like `addon.zip`.
 3. Rename the `.zip` file to `.xpi`, and drag and drop it into Firefox! (Use steps 3 and 4 of method 2 to install on Android)
 
-You can now [start using it](Start using the add-on.md)!
+You can now [start using it](https://github.com/helloyanis/media-downloader-unleashed/wiki/Start-using-the-add-on)!
 
 # How to install Media Downloader Unleashed on Chrome, Edge, etc.
 
