@@ -1,5 +1,16 @@
 # Troubleshooting
 
+## ❓️ The download failed with an error!
+
+| **Error name** | **Possible causes** | **Solution** |
+|---|---|---|
+| `NetworkError when attempting to fetch resource.` | - Poor internet connection (or no connection at all) - Your firewall blocks the website | - Check the strength of your internet connection and try again - Check your network and firewall settings *When the `Media Cache` option is enabled and this error occurs mid-download, starting the download again should skip downloading the parts that were already downloaded* |
+| `Content-Length header of network response exceeds response Body.` | - Your internet connection stopped working in the middle of a request | - Check the strength of your internet connection and try again *When the `Media Cache` option is enabled, starting the download again should skip downloading the parts that were already downloaded* |
+| `Segment fetch failed : Status 400` (or another number) | - The add-on made a request that the server rejected. | - Check the 3 digit code, then go [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status) for more information about what is happening. |
+| `Cannot find the corresponding request's info in the request history.` | - The add-on saw your media request, but no information associated with it and can't reproduce it | - Restart your browser and try again - Clear your browsing data and try again |
+| `AdaptationSet missing SegmentTemplate` | - This file can't be downloaded yet, as I could not access any website that actually hosts this format | - Contact me (via one of the options at the bottom of the add-on's settings) with a link to the website you are trying to download from so I can implement it. |
+
+
 ## ❓️ The add-on doesn't detect my media!
 
 > 💡 Make sure you followed the procedure in the [step by step usage guide](Start using the add-on.md) and that you are NOT trying to download a YouTube video. YouTube uses their own streaming system which they change regularly, and I recommend using [yt-dlp](https://github.com/yt-dlp/yt-dlp?tab=readme-ov-file#readme) for that.
