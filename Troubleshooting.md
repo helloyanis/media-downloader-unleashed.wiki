@@ -44,3 +44,13 @@ ffmpeg -i $filename_video.ts -i $filename_audio.mp3 -c copy $filename.mp4
 > - The video player you use
 >
 > I will then try to see what's going on!
+
+---
+
+# If your error is still not solved, or not on this page
+
+If reading this page doesn't solve the error, you can report the problem to me, with as much info as possible (Error name, the website you are downloading from, etc) in one of the following ways :
+
+- [GitHub issues](https://github.com/helloyanis/media-downloader-unleashed/issues) (Public, needs an account, and I can get back to you if I need more details)
+- [E-mail](mailto:mediadownloaderunleashed@xn--3s8h30f.ws) (Private, I can get back to you if I need more details)
+- [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSdXpVKZaJm-Yk6DmnkFZHxPLRH4xK51uk7NeioKJ8CxZbxXVA/viewform) (Private, I can only get back to you if you include your email or another way to contact you)
