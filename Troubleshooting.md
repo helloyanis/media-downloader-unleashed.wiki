@@ -13,7 +13,7 @@
 
 ## ❓️ The add-on doesn't detect my media!
 
-> 💡 Make sure you followed the procedure in the [step by step usage guide](Start using the add-on.md) and that you are NOT trying to download a YouTube video. YouTube uses their own streaming system which they change regularly, and I recommend using [yt-dlp](https://github.com/yt-dlp/yt-dlp?tab=readme-ov-file#readme) for that.
+> 💡 Make sure you followed the procedure in the [step by step usage guide](https://github.com/helloyanis/media-downloader-unleashed/wiki/Start-using-the-add-on) and that you are NOT trying to download a YouTube video. YouTube uses their own streaming system which they change regularly, and I recommend using [yt-dlp](https://github.com/yt-dlp/yt-dlp?tab=readme-ov-file#readme) for that.
 
 ## ❓️ The add-on detected things but there are too many items in the list!
 
