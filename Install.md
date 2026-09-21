@@ -1,8 +1,8 @@
 # How to install Media Downloader Unleashed
 
-This add-on is available on GitHub and the Mozilla addons-store. It's not on the Chrome web store because they ask for money to open a developer account, and I don't make any profit from this extension since everything is free.
+This add-on is available on GitHub and the Mozilla addons-store. It's not on the Chrome web store because their API uses different methods as the one used by Firefox.
 
-### Method 1 (Easy 😀) : Install on the Add-ons store *(Firefox)*
+### Method 1 (Easy 😀) : Install on the Add-ons store
 
 This will tell you how to install the add-on on Firefox or any other gecko browser like Librewolf or Fennec.
 
@@ -13,24 +13,11 @@ It's the easiest and recommended one!
 
 That's it, the add-on is installed! You can now [start using it](https://github.com/helloyanis/media-downloader-unleashed/wiki/Start-using-the-add-on)!
 
-### Method 2 (Medium 😐) : Install from GitHub releases *(All browsers)*
-
+### Method 2 (Medium 😐) : Install from GitHub releases
 If you use a Chromium browser, of if for some reason you can't access Mozilla's store, you can install it from GitHub!
 
 1. Go to [the repository's releases](https://github.com/helloyanis/media-downloader-unleashed/releases/latest)
 2. Scroll down and download the `addon.xpi` file. On Firefox for PC, it will ask you to install it directly, so do that! You're done!
-
-
-<details>
-<summary><b>Extra steps for Chromium browsers (Chrome, Edge, Opera, Brave) : <u>Click here to reveal</u></b></summary>
-The steps vary by browser, but here are the instructions for Chromium & Chrome
-<ul>
-<li>Rename the file by replacing the <code>.xpi</code> extension to <code>.zip</code> then extract it into its own folder.</li>
-<li>In your browser, go to the ...` menu, then <code>Extensions</code>, <code>Manage extensions</code>.</li>
-<li>Enable the <code>Developer mode</code> switch, then click <code>Load unpacked extension</code>.</li>
-<li>Select the folder you extracted earlier. It might show errors or warnings but it will still work. It's just that Chromium browsers are not compatible with all the features of Firefox.</li>
-</ul>
-</details>
 
 <details>
 <summary><b>Extra steps for Firefox for Android : <u>Click here to reveal</u></b></summary>
@@ -51,7 +38,3 @@ If you live in a constant state of fear and would like to build the add-on by yo
 3. Rename the `.zip` file to `.xpi`, and drag and drop it into Firefox! (Use steps 3 and 4 of method 2 to install on Android)
 
 You can now [start using it](https://github.com/helloyanis/media-downloader-unleashed/wiki/Start-using-the-add-on)!
-
-# How to install Media Downloader Unleashed on Chrome, Edge, etc.
-
-This will tell you how to install
